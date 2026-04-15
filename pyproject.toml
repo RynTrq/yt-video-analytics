@@ -1,0 +1,17 @@
+[project]
+name = "yt-video-analytics-api"
+version = "1.0.0"
+description = "FastAPI service for collecting and querying YouTube watch-session analytics in TimescaleDB."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "UP007", "UP017", "UP045"]
